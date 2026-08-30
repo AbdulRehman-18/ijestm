@@ -1,0 +1,33 @@
+{
+  "name": "igtm-launch",
+  "version": "1.0.0",
+  "description": "IJESTM launch walkthrough video",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render IJESTMLaunch out/ijestm-launch.mp4",
+    "upgrade": "remotion upgrade",
+    "typecheck": "tsc --noEmit",
+    "capture": "node scripts/capture-site.mjs",
+    "capture:flows": "node scripts/capture-flows.mjs"
+  },
+  "repository": {},
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@remotion/cli": "4.0.518",
+    "@remotion/effects": "4.0.518",
+    "@remotion/google-fonts": "4.0.518",
+    "@remotion/media": "4.0.518",
+    "@remotion/media-utils": "4.0.518",
+    "@remotion/shapes": "4.0.518",
+    "@remotion/transitions": "4.0.518",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.518"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/web": "0.0.166",
+    "playwright-core": "^1.62.1",
+    "typescript": "5.8.2"
+  }
+}
